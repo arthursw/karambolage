@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Arthur Masson <arthur.sw@gmail.com>"]
+channels = ["conda-forge"]
+name = "karambolage"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+git = ">=2.52.0,<3"
+hugo = ">=0.155.2,<0.156"
